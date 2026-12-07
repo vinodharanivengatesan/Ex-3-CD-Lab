@@ -99,7 +99,8 @@ void yyerror(const char *s)
 }
 ```
 # OUTPUT
-<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/09f0bbac-c02c-4230-8367-3c830203d29b" />
+<img width="856" height="461" alt="Screenshot 2026-12-07 101201" src="https://github.com/user-attachments/assets/edf54d2e-5d95-40ba-ab8e-501dc9c80dd8" />
+
 
 # RESULT
 A YACC program to recognize a valid arithmetic expression that uses operator +,-,* and / is executed successfully and the output is verified.
